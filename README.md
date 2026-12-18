@@ -4,7 +4,6 @@
 {
   "title": "Software Engineer",
   "experience": "1.5+ Years",
-  "production_apps": "10+",
   "interest": ["AI", "System Design", "Cloud Computing", "Startups"],
   "skills": {
     "frontend": ["React.js", "Next.js", "Flutter"],
