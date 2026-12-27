@@ -6,11 +6,9 @@
   "experience": "1.5+ Years",
   "interest": ["AI", "System Design", "Cloud Computing", "Startups"],
   "skills": {
-    "frontend": ["React.js", "Next.js", "Flutter"],
-    "backend": ["Node.js", "Express.js", "FastAPI"],
-    "applied_ai": ["LLMs", "RAG", "MCP", "Agents"],
-    "devops": ["Docker", "Linux", "Nginx", "CI/CD", "VPS/VMs"],
-    "cloud_hosting": ["AWS", "Hostinger", "GCP", "Railway", "Render"],
+    "full_stack": ["JS", "Python", "Dart"],
+    "applied_ai": ["LLMs", "RAG", "MCP", "Agents", "Claude Code"],
+    "devops": ["Docker", "Linux", "Nginx", "CI/CD", "AWS", "GCP", "Hostinger"],
     "microsoft_power_platform": ["Power Apps", "Power Automate", "Dataverse", "Power BI", "Dynamics 365"],
   }
 }
