@@ -17,3 +17,8 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,fastapi,django,express,docker,linux,nginx,aws,gcp,postgresql,supabase,mongodb,firebase" />
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whereistheali/whereistheali/output/snake-dark.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/whereistheali/whereistheali/output/snake.svg" />
+</picture>
